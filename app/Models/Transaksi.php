@@ -16,7 +16,9 @@ class Transaksi extends Model
         'buku_id',
         'tanggal_pinjam',
         'tanggal_kembali',
-        'status'
+        'status',
+        'jumlah',
+        'alasan_penolakan'
     ];
 
     // Relasi ke user
